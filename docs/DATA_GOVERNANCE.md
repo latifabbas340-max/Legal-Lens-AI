@@ -1,0 +1,3 @@
+# Data Governance
+
+Prefer official legislative portals, official court websites and treaty repositories. Record jurisdiction, issuing body, citation, original language, source URL, retrieval timestamp, publication date, effective dates, amendment status, license review, reviewer and source hash. Public accessibility does not automatically authorize bulk reuse; review copyright, database rights, API terms and website conditions. Preserve original-language text and label machine translations. Do not ingest confidential client material into this demo. Production needs encryption, access controls, retention and deletion workflows, audit logs and privacy review.
