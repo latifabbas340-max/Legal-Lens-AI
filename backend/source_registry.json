@@ -1,0 +1,12 @@
+[
+ {"code":"US","name":"United States","region":"North America","sources":[{"name":"U.S. Code","url":"https://uscode.house.gov/","type":"Federal legislation"},{"name":"Congress.gov","url":"https://www.congress.gov/","type":"Legislation"},{"name":"CourtListener","url":"https://www.courtlistener.com/","type":"Case law research"}]},
+ {"code":"UK","name":"United Kingdom","region":"Europe","sources":[{"name":"legislation.gov.uk","url":"https://www.legislation.gov.uk/","type":"Legislation"},{"name":"Find Case Law","url":"https://caselaw.nationalarchives.gov.uk/","type":"Case law"}]},
+ {"code":"EU","name":"European Union","region":"Europe","sources":[{"name":"EUR-Lex","url":"https://eur-lex.europa.eu/","type":"EU law"},{"name":"CURIA","url":"https://curia.europa.eu/","type":"EU case law"}]},
+ {"code":"IN","name":"India","region":"South Asia","sources":[{"name":"India Code","url":"https://www.indiacode.nic.in/","type":"Central legislation"},{"name":"Supreme Court of India","url":"https://www.sci.gov.in/","type":"Judgments"}]},
+ {"code":"PK","name":"Pakistan","region":"South Asia","sources":[{"name":"National Assembly of Pakistan","url":"https://na.gov.pk/","type":"Legislation"},{"name":"Supreme Court of Pakistan","url":"https://www.supremecourt.gov.pk/","type":"Judgments"}]},
+ {"code":"CA","name":"Canada","region":"North America","sources":[{"name":"Justice Laws","url":"https://laws-lois.justice.gc.ca/","type":"Federal legislation"},{"name":"Supreme Court of Canada","url":"https://www.scc-csc.ca/","type":"Judgments"}]},
+ {"code":"AU","name":"Australia","region":"Oceania","sources":[{"name":"Federal Register of Legislation","url":"https://www.legislation.gov.au/","type":"Commonwealth legislation"},{"name":"AustLII","url":"https://www.austlii.edu.au/","type":"Legal information"}]},
+ {"code":"SA","name":"Saudi Arabia","region":"Middle East","sources":[{"name":"Bureau of Experts","url":"https://laws.boe.gov.sa/","type":"Laws and regulations"}]},
+ {"code":"ZA","name":"South Africa","region":"Africa","sources":[{"name":"South African Government","url":"https://www.gov.za/documents","type":"Government legislation and documents"}]},
+ {"code":"INT","name":"International","region":"International","sources":[{"name":"UN Treaty Collection","url":"https://treaties.un.org/","type":"Treaties"},{"name":"UN Digital Library","url":"https://digitallibrary.un.org/","type":"UN documents"},{"name":"International Court of Justice","url":"https://www.icj-cij.org/","type":"Judgments"}]}
+]
